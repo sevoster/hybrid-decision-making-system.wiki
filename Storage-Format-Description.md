@@ -15,7 +15,7 @@ Example of fact document in database:
     "coefficient": 0.9 
 }
 ```
-* **_id_** - unique identificator (using for search in database)
+* **_id_** - unique identifier (using for search in database)
 * **_type_** - type of fact:
     * _'a'_ - antecedent
     * _'c'_ - consequent
@@ -45,9 +45,9 @@ Example of rule document in database:
     }
 }
 ```
-* **_predecessors_** - list of predecessors (antecedents|intermediate consequents) with coefficients of confidence
-    * _id_ - identificator of antecedent
+* **_predecessors_** - list of predecessors (antecedents|intermediate consequent) with coefficients of confidence
+    * _id_ - identifier of antecedent
     * _coefficient_ - confidence value for this rule
 * **_successor_** - consequent description
-    * _id_ - indentificator of consequent
+    * _id_ - identifier of consequent
     * _coefficient_ - confidence coefficient
